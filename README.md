@@ -4,6 +4,12 @@ A 3D globe that shows what is happening on Earth right now, built to run as a sc
 
 TinyWorld is a single web page (Three.js / WebGL) that pulls live data from free public APIs and draws it on a stylized, spinning globe.
 
+![TinyWorld globe](screenshots/globe.jpg)
+
+| Close-up: rivers, roads, ships and cities | Live wildfires (NASA FIRMS) and planes |
+|---|---|
+| ![Close-up](screenshots/closeup.jpg) | ![Wildfires](screenshots/wildfires.jpg) |
+
 ## What it shows
 
 - **Natural events:** earthquakes (USGS), volcano alerts (USGS), wildfires (NASA FIRMS), hurricanes and forecast cones (NOAA NHC), tsunami warnings (tsunami.gov)
