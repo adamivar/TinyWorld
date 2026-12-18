@@ -1,0 +1,13 @@
+# Secrets: your own NASA FIRMS key stays on this PC
+firms-key.txt
+
+# Downloaded data cache (rebuilt automatically by server.py)
+cache/
+
+# Old copies and local tool settings
+index.backup-*.html
+.claude/
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
